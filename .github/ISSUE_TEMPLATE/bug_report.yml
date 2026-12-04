@@ -1,5 +1,5 @@
 name: Bug report
-description: Report an issue with the API and include steps to reproduce it.
+description: Report an issue with the site and include steps to reproduce it.
 title: "[Bug]: "
 labels: ["bug", "triage"]
 body:
