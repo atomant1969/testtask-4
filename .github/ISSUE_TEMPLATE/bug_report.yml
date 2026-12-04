@@ -35,10 +35,10 @@ body:
       label: Environment Details
       description: "Include your OS, Java version, application URL, and WireMock port."
       placeholder: |
-        OS:
-        Java version:
-        Application URL: http://localhost:8080
-        WireMock port: 8888
+        OS: Windows 10
+        Browser: Версия: 158.0.8127.89
+        login: гост
+        URL: https://stavkinasport.com/
     validations:
       required: false
 
