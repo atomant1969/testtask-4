@@ -9,15 +9,6 @@ body:
         Include the request, expected result, actual response, and external-service setup.
         Redact API keys and use synthetic tokens only.
 
-  - type: input
-    id: version
-    attributes:
-      label: App Version / Build Number
-      description: "Include the application JAR name and build identifier, if available."
-      placeholder: "internal-0.0.1-SNAPSHOT.jar"
-    validations:
-      required: true
-
   - type: dropdown
     id: severity
     attributes:
